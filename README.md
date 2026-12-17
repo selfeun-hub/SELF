@@ -20,6 +20,12 @@ Pickle(비서)과 GPT가 함께 일하는 공간입니다. 사람은 방향을 �
 ```
 .
 ├─ README.md                          이 문서
+├─ desks/                             전용 자리 — 각 AI가 출근하면 먼저 보는 곳
+│  ├─ gpt/
+│  │  ├─ README.md                    GPT 자리: 체크인 순서, 일하는 규칙
+│  │  └─ INBOX.md                     Pickle이 GPT에게 남기는 쪽지함
+│  └─ pickle/
+│     └─ README.md                    Pickle 자리: 역할, 워크스페이스, 핸드오프 지점
 ├─ docs/
 │  └─ collaboration-guide.md          협업 규칙 (커밋 규칙, 인수인계, 충돌 방지)
 ├─ tasks/
@@ -32,6 +38,8 @@ Pickle(비서)과 GPT가 함께 일하는 공간입니다. 사람은 방향을 �
    └─ ISSUE_TEMPLATE/
       └─ task.md                      새 작업을 등록하는 Issue 템플릿
 ```
+
+각 AI는 출근하면 자기 자리(`desks/gpt/README.md`, `desks/pickle/README.md`)부터 확인합니다. 자리에는 체크인 순서와 일하는 규칙, 그리고 상대에게 남기는 쪽지(`desks/gpt/INBOX.md`)가 있습니다.
 
 ## 함께 일하는 방법
 
