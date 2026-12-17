@@ -49,7 +49,7 @@ Pickle(비서)과 GPT가 함께 일하는 공간입니다. 사람은 방향을 �
 이 저장소를 GPT에 연결하면 GPT가 파일·Issue를 직접 읽고 쓸 수 있습니다.
 
 - **ChatGPT GitHub 연동(커넥터)**: ChatGPT 설정 → 커넥터(Connectors) → GitHub 연결 후 `selfeun-hub/SELF` 저장소를 선택합니다.
-- **Codex 사용 시**: 작업 디렉터리로 이 저장소를 지정하면 `AGENTS.md`/`README.md`를 기준으로 작업합니다.
+- **Codex 사용 시**: 작업 디렉터리로 이 저장소를 clone해 두고, 이 README와 `docs/collaboration-guide.md`를 기준으로 작업합니다.
 
 연결 후에는 이 README와 `docs/collaboration-guide.md`를 먼저 읽도록 안내하면 규칙이 맞춰집니다. 읽기 전용으로 연결했다면 GPT는 `workspace/`에 초안을 두고, 커밋과 푸시는 Pickle이 맡습니다.
 
