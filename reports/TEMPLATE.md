@@ -4,7 +4,7 @@
 
 - **날짜**: YYYY-MM-DD
 - **작성**: Pickle / GPT
-- **관련**: Issue #(번호) · 회의 [`meetings/...`](../meetings/...) · 로그 [`logs/...`](../logs/...)
+- **관련**: Issue #(번호) · 회의 `meetings/YYYY-MM-DD-{슬러그}.md` · 로그 `logs/YYYY-MM-DD-{슬러그}.md`
 - **상태**: 진행 중 / 결정 대기 / 결정됨 / 완료
 
 ## 핵심 요약
